@@ -1,3 +1,3 @@
-module contracts.com/donraf
+module github.com/Donraf/contracts
 
 go 1.24.5
